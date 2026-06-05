@@ -1,0 +1,104 @@
+﻿CHAPTER 6 - PROGRAMMING PROJECTS
+
+
+1. Write a program that asks the user to enter their age. If the age entered is less
+   than 18 the user is a minor. Please print "Youth is a wonderful thing. Enjoy." If
+   the user enters an age that is equal to or greater than 18 please print "Age is a state
+   of mind."
+
+
+2. Write a program that calculates the wage for a certain amount of hours worked. Ask
+   the user how many hours a week they worked. A standard work week is 40 hours. The
+   user makes $8.00 / hour. If the user worked more than 40 hours a week they earn
+   time and a half for each hour they work over 40 hours. For instance, if the user
+   enter 44 hours of work they make:
+           
+        40 * 8.00 = $320
+        4 * 12.00 = $ 48
+                    ----
+                    $368
+
+
+   Hint: Create an if statement that checks is the hours worked is greater than the
+   standard work week. If the hours worked are greater than the standard 40
+   hours you will have a certain calculation to figure out the pay. If the
+   hours worked are less than or equal to the standard 40 hour work week you
+   will need a different calculation to figure out the pay.
+
+
+3. Write a program that lets a user play a simple guessing game to guess a number
+   between 1 and 10. To play this game you will need to have the program generate a
+   random number between 1 and 10. Here is the code to do this.
+   
+       import java.util.Random; // this imports the Random Generator at the top of the
+       . // program
+       .
+       .
+       int answer, guess;
+       Random generator = new Random();
+       answer = generator.nextInt(10) + 1;
+
+
+   The code above generates a random number between 1 and 10 and stores that answer in
+   the int variable answer.
+
+
+   Ask the user to enter a value between 1 and 10. This number will be stored in the
+   guess variable. Once the guess variable is populated, compare it to the answer
+   variable. If the guess variable and answer are equal display "You got it! Good
+   guess!" If the guess is not correct display on two separate lines "That is not
+   correct, sorry." and "The answer was " + answer.
+
+
+4. Write a program that uses nested-if statements to determine the smallest value of
+   three numbers. Enter three integers and store them in variables num1, num2, and
+   num3. Once your variables are populated determine which variable has the smallest  
+   value.
+
+
+
+
+
+
+
+
+5. Write a program that asks for an integer and then displays whether the number is
+   even or odd. Hint: take the number the user entered and use the modulus operator
+   to determine if there is a remainder (x % 2). If there is a remainder the number is
+   odd. If there is not a remainder the number is even. Display whether the number is odd  
+   or even.
+
+
+6. Use the following information to write a program that asks for an amount of money
+   in American dollars and then prompts the user to select the currency into which the
+   dollars are to be converted.
+
+
+       1 dollar = 0.7646 Euro
+       1 dollar = 86.950 Japanese Yen
+       1 dollar = 6.7760 Chinese Yuan Renminbi
+       1 dollar = 1/1200 ounce of gold (or 1 ounce of gold = $1200 us dollars)
+
+
+   You can use if/else statements or a switch case statement if you want to try
+   something new.
+
+
+7. Write a program that asks the user a multiple-choice question on a topic of your
+   choice. Test the user's answer to see if the correct response was entered.
+
+
+8. Design and implement an application that reads an integer value representing a year
+   input by the user. The purpose of the program is to determine if the year is a
+   leap year (and therefore has 29 days in February) in the Gregorian calendar. A
+   year is a leap year if it is divisible by 4, unless it is also divisible by 100 but
+   not 400. For example, the year 2003 is not a leap year, but 2004 is. The year
+   1900 is not a leap year because it is divisible by 100, but the year 2000 is a leap
+   year because even though it is divisible by 100, it is also divisible by 400.
+   Produce an error message for any input value less than 1582 (the year the Gregorian
+   calendar was adopted).
+ 
+   Another way to think of this is:
+   1) If a year is divisible by 4 it is a leap year if #2 does not apply.
+   2) If a year is divisible by 100 it is not a leap year unless #3 applies.
+   3) If a year is divisible by 400 it is a leap year.

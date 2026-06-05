@@ -1,0 +1,75 @@
+﻿CHAPTER 7 - PROGRAMMING PROJECTS 
+
+
+1. Create new versions of the Stars program to print the following
+   patterns. Create a separate program to produce each pattern. Hint:
+   parts b, c, and d require several loops, some of which print a specific
+   number of spaces. 
+
+
+a) **********                 b)                 *                 c) **********                 d) * 
+   *********                 **             *********         *** 
+   ********                 ***              ********        ***** 
+   *******                 ****               *******       ******* 
+   ******                 *****                ******      ********* 
+   *****                 ******                 *****      ********* 
+   ****                 *******                  ****       ******* 
+   ***                 ********                   ***        ***** 
+   **                 *********                    **         *** 
+   *                 **********                     *          * 
+
+
+2. Design and implement an application that plays the rock-paper-scissors
+   game against the computer. When played between two people, each person 
+   picks one of three options(usually shown by a hand gesture) at the same
+   time, and a winner is determined. In the game, rock beats scissors,
+   scissors beats paper, and paper beats rock. The program should randomly
+   choose one of the three options (without revealing it), then ask for
+   the user's selection. At that point, the program reveals both choices
+   and prints a statement indicating that the user won, that the computer
+   won, or that it was a tie. Keep playing until the user chooses to stop,
+   then print the number of user wins, losses and ties. 6. Design and
+   implement an application that simulates a simple slot machine in which
+   three numbers between 0 and 9 are randomly selected and printed side by
+   side.  Print a statement saying all three of the numbers are the same,
+   or any two of the numbers are the same, when this happens. Keep playing
+   until the user chooses to stop.
+
+
+3. Change the Gregorian calendar program from chapter 6 so that the user
+   can enter more than one year. Let the user end the program by entering
+   a sentinel value. Validate each input value to make sure it is greater
+   than or equal to 1582. 
+
+
+4. Design and implement an application that prints the first few verses of
+   the traveling song "One Hundred Bottles of Beer." Use a loop so that
+   each iteration prints one verse. Read the number of verses to print
+   from the user. Validate the input. The following are the first two
+   verses of the song: 100 bottles of beer on the wall 100 bottles of beer
+   If one of those bottles should happen to fall 99 bottles of beer on the
+   wall 99 bottles of beer on the wall 99 bottles of beer If one of those
+   bottles should happen to fall 98 bottles of beer on the wall 
+
+
+
+
+
+
+5. Design and implement an application that plays the Hi-Lo guessing game
+   with numbers. The program should pick a random number between 1 and 100
+   (inclusive), then keep asking the user to guess the number. On each
+   guess, report to the user that he or she is correct or that the guess 
+   is high or low. Keep accepting guesses until the user guesses correctly
+   or quits. Use a sentinel value to determine whether the user wants to
+   quit.  Count the number of guesses and report that value when the user
+   guesses correctly. At the end of each game (by quitting or correct
+   guess), ask whether the user wants to play again. Keep playing games
+   until the user chooses to stop. 
+
+
+6. Design and implement an application that simulates a simple slot 
+   machine in which three numbers between 0 and 9 are randomly selected
+   and printed side by side. Print a statement saying all three of the
+   numbers are the same, or any two of the numbers are the same, when this
+   happens. Keep playing until the user chooses to stop.

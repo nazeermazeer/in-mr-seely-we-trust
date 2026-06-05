@@ -1,0 +1,94 @@
+﻿CHAPTER 4 / 5 - PROGRAMMING PROJECTS
+1. Write an application where the user inputs three numbers and prints the average of the
+   three numbers.
+
+
+2. Write an application where the user enters two numbers which have a data type as double
+   and prints the sum, difference, and product of the two numbers.
+
+
+3. Create TempConverter application to convert from Fahrenheit to Celsius.
+   (Hint: the formula to convert Fahrenheit to Celsius is: C = (F - 32) * (5.0/9.0) .
+   Read the Fahrenheit temperature from the user.
+
+
+4. Create a second TempConverter2 application to convert from Celsius to Fahrenheit.
+   (Hint: the formula to convert Celsius to Fahrenheit is: F = C * (9.0/5.0) + 32 .
+   Read the Celsius temperature from the user.
+
+
+5. Write an application that converts miles to kilometers. (Hint: One mile equals
+   1.60935 kilometers.) Read the miles value from the user as a floating point value.
+
+
+6. Write an application that reads values representing a time in hours, minutes, and
+   seconds. Then print the same time in seconds. (For example, 1 hour, 28 minutes,
+   and 42 seconds is equal to 5322 seconds.
+
+
+   Here is what the math looks like:
+   1 hour = 60 minutes = 3600 seconds
+            28 minutes = 1680 seconds
+                         + 42 seconds
+                         ----
+                         5322 seconds
+   )
+
+
+7. Write an application that reads the radius of a sphere and prints its volume and
+   surface area. Use the following formulas. Print the output to four decimal places.
+   
+   Volume = 4/3 * π * R3
+   Surface area = 4 * π * R2
+
+
+   - R represents the radius.
+   - π is Pie and its Java method is Math.PI.
+   - R3 is the radius to the third power. You will need to use the following Java
+     method: Math.pow(R,3) and Math.pow(R,2).
+   - The Volume of a sphere with radius 5 is ~523.6.
+   - The Surface area of a sphere with radius 5 is ~314.16.
+
+
+        Volume = 4.0/3.0 * Math.PI * Math.pow(r, 3)
+      Surface area = 4 * Math.PI * Math.pow(r, 2)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+8. Write an application that reads the lengths of the sides of a triangle from the
+   user. Compute the area of the triangle using Heron's formula (below), in which S
+   is half of the perimeter of the triangle, and a, b, and c are the lengths of the
+   three sides. Print the area to three decimal places.
+
+
+   S = (A + B + C) / 2
+
+
+   Area = Math.sqrt(S * (S - A) * (S - B) * (S - C))
+
+
+   - The Area of a triangle with sides 3, 4, and 5 is 6.
+
+
+
+
+9. Write an application that computes the number of miles per gallon (mpg) of gas for
+   a trip. The total amount of gas used should be a floating point number. Also,
+   accept two numbers representing the odometer readings at the start and end of the
+   trip.
+
+
+   mpg = (ending odometer - starting odometer) / gallons of gas used on trip

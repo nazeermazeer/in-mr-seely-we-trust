@@ -1,0 +1,12 @@
+﻿CHAPTER 3 PROGRAMMING PROJECTS
+
+
+1. Create a class called credit card account.  Create a method called displaycardinfo().  Define the following variables: credit card number number, user name, card balance, business account, and premium account.  Hint: define business account as a boolean and premium as a char.  You should understand how to define the rest of the variables.  Demonstrate that you know how to assign proper data to each variable and display the variables in an output message in the displaycardinfo() method.  
+ 
+2. Create a class called cell phone account.  Create a method called displaycellphoneinfo().  Define the following variables: cell phone number, user name, phone bill, minutes remaining, and family plan.  Hint: define minutes remaining as a boolean and family plan as a char.  You should understand how to define the rest of the variables.  Demonstrate that you know how to assign proper data to each variable and display the variables in an output message in the displaycellphoneinfo() method.
+
+
+3. Create a class called basketball player.  Create a method called displayplayerinfo().  Define the following variables: player name, player number, average points per game, hall of fame, and is injured.  Hint: define hall of fame as a boolean and is injured as a char.  You should understand how to define the rest of the variables.  Demonstrate that you know how to assign proper data to each variable and display the variables in an output message in the displayplayerinfo() method.
+
+
+4. Create a class called employee.  Create a method called displayemplyeeinfo().  Define the following variables: employee name, employee id number, hourly pay, is executive, and gender.  Hint: define is executive as a boolean and gender as a char.  You should understand how to define the rest of the variables.  Demonstrate that you know how to assign proper data to each variable and display the variables in an output message in the displayemplyeeinfo() method.
